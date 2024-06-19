@@ -18,7 +18,7 @@ Permission: pf.rankup.others
 ### Rank List
 Command: /ranks
 Usage: gives a list of all ranks available   
-Permission: pf.rankup.others  
+Permission: pf.ranks  
 ### Rank Info
 Command: /rank
 Usage: gives information about current rank   
