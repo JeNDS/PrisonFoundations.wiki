@@ -5,6 +5,8 @@ Permission: pf.admin for all permissions
 || = Or  
 
 # Ranks
+Usage: must give player permission for each rank   
+permission: pf.ranks.{rankName}   
 ###  Rankup
 Command: /rankup    
 Usage: players use this to rankup   
@@ -21,7 +23,9 @@ Permission: pf.rankup.others
 Command: /rank
 Usage: gives information about current rank   
 Permission: pf.rank   
-# Shop    
+# Shop  
+Usage: must give player permission for each shop   
+permission: pf.shops.{shopName}     
 ### Sell
 Command: /sell    
 Usage: ability to sell to current shop   
@@ -76,4 +80,4 @@ Usage: gives you a sign with information about mines that updates when you place
 Permission: pf.signs    
 Command: /pf signs {mineName} {percentage | time}   
 Usage: gives you a sign with information about mines that updates when you place it  
-Permission: pf.signs   
+Permission: pf.signs    
