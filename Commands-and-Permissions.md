@@ -34,6 +34,10 @@ Permission: pf.sell
 Command: /sell {player} [shopName]   
 Usage: ability to sell to current shop   
 Permission: pf.sell.others   
+### Prices
+Command: /prices {shopName}   
+Usage: opens a GUI with price information about the shop   
+Permission: pf.prices   
 # Prison Foundations
 ### Mines
 Command: /pf mines    
