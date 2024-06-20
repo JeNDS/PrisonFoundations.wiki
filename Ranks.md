@@ -11,7 +11,8 @@ Check the Placeholders [Here](https://github.com/JeNDS/PrisonFoundations/wiki/Pl
 
 ## Rank YML
 
-<img width="834" alt="Screenshot 2024-06-19 at 5 45 06 PM" src="https://github.com/JeNDS/PrisonFoundations/assets/18080523/ae0e96cf-7264-4d10-8543-c96a88614848">
+<img width="805" alt="Screenshot 2024-06-20 at 4 09 11 AM" src="https://github.com/JeNDS/PrisonFoundations/assets/18080523/5ef96434-adb8-4203-95c5-68386f419979">
+
 
 
 
